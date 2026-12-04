@@ -37,7 +37,7 @@ An interactive cybersecurity awareness platform featuring adaptive learning, bil
 
 An AR and machine learning-based pet care application. My contribution focused on the dog nutrition recommendation module and image classification.
 
-[View Repository](https://github.com/amaajayawardhana/PAWSAGE-PetCareAPP)
+
 
 ## Let's Connect
 
